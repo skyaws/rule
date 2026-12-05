@@ -1,4 +1,12 @@
 payload:
+  - DOMAIN,twkan.com
+  - DOMAIN,bgm.tv
+  - DOMAIN,api.bgm.tv
+  - DOMAIN,api.pivlite.com
+  - DOMAIN,bravedefault.com
+  - DOMAIN,api.bravedefault.com
+  - DOMAIN,cfq.creativeinfo.org
+  - DOMAIN,api.copy2000.online
   - DOMAIN,tu.mwzu.cc
   - DOMAIN,manwauu.cc
   - DOMAIN,manwari.cc
