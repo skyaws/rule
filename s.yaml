@@ -1,4 +1,7 @@
 payload:
+  - DOMAIN,dm.wodenas.xin#弹幕
+  - DOMAIN,tp.spfcas.com
+  - DOMAIN,link.trilliwon.com
   - DOMAIN,twkan.com
   - DOMAIN,bgm.tv
   - DOMAIN,api.bgm.tv
@@ -6,7 +9,7 @@ payload:
   - DOMAIN,bravedefault.com
   - DOMAIN,api.bravedefault.com
   - DOMAIN,cfq.creativeinfo.org
-  - DOMAIN,api.copy2000.online
+  - DOMAIN,api.copy2000.online#漫画
   - DOMAIN,tu.mwzu.cc
   - DOMAIN,manwauu.cc
   - DOMAIN,manwari.cc
