@@ -1,5 +1,7 @@
 payload:
   - DOMAIN,dm.wodenas.xin #弹幕
+  - DOMAIN,streambridge-studio-markers.vercel.app
+  - DOMAIN,hub.kelee.one
   - DOMAIN,tp.spfcas.com
   - DOMAIN,link.trilliwon.com
   - DOMAIN,twkan.com
@@ -13,8 +15,6 @@ payload:
   - DOMAIN,tu.mwzu.cc
   - DOMAIN,manwauu.cc
   - DOMAIN,manwari.cc
-  - DOMAIN,hub.kelee.one
-  - DOMAIN,streambridge-studio-markers.vercel.app
   - DOMAIN,hanime1.me
   - DOMAIN,hembed.com
   - DOMAIN,iili.io
