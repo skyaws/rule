@@ -9,6 +9,10 @@ payload:
   - DOMAIN,godamh.com
   - DOMAIN,happymh.com
   - DOMAIN,m.happymh.com
+  - DOMAIN,reader.hipmh.top
+  - DOMAIN,hipapi1.s3file.top
+  - DOMAIN,hip-cf-1.s3imgs.top
+  - DOMAIN,m.hipmh.com
 
   - DOMAIN,www.cool18.com
   - DOMAIN,cool168.win
