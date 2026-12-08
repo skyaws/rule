@@ -12,6 +12,7 @@ payload:
   - DOMAIN,reader.hipmh.top
   - DOMAIN,hipapi1.s3file.top
   - DOMAIN,hip-cf-1.s3imgs.top
+  - DOMAIN,hip-tx-1.s3imgs.top
   - DOMAIN,m.hipmh.com
 
   - DOMAIN,www.cool18.com
