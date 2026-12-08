@@ -1,4 +1,10 @@
 payload:
+  - DOMAIN,linux.do
+  - DOMAIN,image.tmdb.org
+  - DOMAIN,69shuba.com
+  - DOMAIN,www.69shuba.com
+  - DOMAIN,yfamilys.com
+  - DOMAIN,yyue.lyezi.cc
   - DOMAIN,dm.wodenas.xin #弹幕
   - DOMAIN,streambridge-studio-markers.vercel.app
   - DOMAIN,hub.kelee.one
@@ -12,6 +18,7 @@ payload:
   - DOMAIN,api.bravedefault.com
   - DOMAIN,cfq.creativeinfo.org
   - DOMAIN,api.copy2000.online #漫画
+  - DOMAIN,godamh.com
   - DOMAIN,reader.hipmh.top
   - DOMAIN,hipapi1.s3file.top
   - DOMAIN,hip-cf-1.s3imgs.top
