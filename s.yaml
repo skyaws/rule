@@ -20,6 +20,7 @@ payload:
   - DOMAIN,api.copy2000.online #漫画
   - DOMAIN,godamh.com
   - DOMAIN,reader.hipmh.top
+  - DOMAIN,cover.s3imgs.top
   - DOMAIN,hipapi1.s3file.top
   - DOMAIN,hip-cf-1.s3imgs.top
   - DOMAIN,hip-tx-1.s3imgs.top
