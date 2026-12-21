@@ -1,17 +1,17 @@
 payload:
   - DOMAIN,linux.do
-  - DOMAIN,image.tmdb.org
+  - DOMAIN,twkan.com
   - DOMAIN,69shuba.com
   - DOMAIN,www.69shuba.com
   - DOMAIN,yfamilys.com
   - DOMAIN,yyue.lyezi.cc
   - DOMAIN,www.wnacg.com
+  - DOMAIN,image.tmdb.org
   - DOMAIN,dm.wodenas.xin #弹幕
   - DOMAIN,streambridge-studio-markers.vercel.app
   - DOMAIN,hub.kelee.one
   - DOMAIN,tp.spfcas.com
   - DOMAIN,link.trilliwon.com
-  - DOMAIN,twkan.com
   - DOMAIN,bgm.tv
   - DOMAIN,api.bgm.tv
   - DOMAIN,api.pivlite.com
